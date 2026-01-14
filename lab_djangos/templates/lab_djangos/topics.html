@@ -1,0 +1,12 @@
+ {%extends "lab_djangos/base.html"%}
+    {%block content%}
+        Topics:
+        <ul>
+            {% for topic in topics  %}
+                <li>{{ topic }}</li>
+            {%empty%}
+            <li>Don't have topic in the list</li>
+
+            {% endfor  %}
+        </ul>
+    {% endblock content %}
